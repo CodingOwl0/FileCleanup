@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>FileCleanup</RootNamespace>
+    <TargetFramework>net8.0</TargetFramework>
+    <Copyright>Luca Franziskowski</Copyright>
+    <Description>Program to delete specific files fast.</Description>
+    <PackageIcon>file-icon.png</PackageIcon>
+    <PackageReleaseNotes>Initial release</PackageReleaseNotes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\..\..\OneDrive - Schiller Medizintechnik GmbH\Bilder\Icons\file-icon.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "FileCleanup": {
+      "commandName": "Project",
+      "commandLineArgs": "-y 1 -f *.exe C:\\Users\\franzisko\\Downloads"
+    }
+  }
+}

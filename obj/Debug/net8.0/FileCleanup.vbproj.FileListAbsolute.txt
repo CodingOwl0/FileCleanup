@@ -1,0 +1,14 @@
+C:\Users\franzisko\source\repos\FileCleanup\FileCleanup\bin\Debug\net8.0\FileCleanup.exe
+C:\Users\franzisko\source\repos\FileCleanup\FileCleanup\bin\Debug\net8.0\FileCleanup.deps.json
+C:\Users\franzisko\source\repos\FileCleanup\FileCleanup\bin\Debug\net8.0\FileCleanup.runtimeconfig.json
+C:\Users\franzisko\source\repos\FileCleanup\FileCleanup\bin\Debug\net8.0\FileCleanup.dll
+C:\Users\franzisko\source\repos\FileCleanup\FileCleanup\bin\Debug\net8.0\FileCleanup.pdb
+C:\Users\franzisko\source\repos\FileCleanup\FileCleanup\obj\Debug\net8.0\FileCleanup.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\franzisko\source\repos\FileCleanup\FileCleanup\obj\Debug\net8.0\FileCleanup.AssemblyInfoInputs.cache
+C:\Users\franzisko\source\repos\FileCleanup\FileCleanup\obj\Debug\net8.0\FileCleanup.AssemblyInfo.vb
+C:\Users\franzisko\source\repos\FileCleanup\FileCleanup\obj\Debug\net8.0\FileCleanup.vbproj.CoreCompileInputs.cache
+C:\Users\franzisko\source\repos\FileCleanup\FileCleanup\obj\Debug\net8.0\FileCleanup.dll
+C:\Users\franzisko\source\repos\FileCleanup\FileCleanup\obj\Debug\net8.0\refint\FileCleanup.dll
+C:\Users\franzisko\source\repos\FileCleanup\FileCleanup\obj\Debug\net8.0\FileCleanup.pdb
+C:\Users\franzisko\source\repos\FileCleanup\FileCleanup\obj\Debug\net8.0\FileCleanup.genruntimeconfig.cache
+C:\Users\franzisko\source\repos\FileCleanup\FileCleanup\obj\Debug\net8.0\ref\FileCleanup.dll
